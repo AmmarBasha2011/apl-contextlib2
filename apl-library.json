@@ -1,0 +1,20 @@
+{
+  "name": "contextlib2",
+  "package": "contextlib2",
+  "version": "1.0.0",
+  "title": "مكتبة contextlib2 — مكتبة contextlib2 للغة APL للغة APL",
+  "description": "مكتبة contextlib2 للغة APL. كلمات عربية للغة APL تلف حزمة contextlib2.",
+  "entry": "contextlib2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "contextlib2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "contextlib2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-contextlib2"
+}
