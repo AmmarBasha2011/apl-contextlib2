@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة contextlib2 للغة APL
 
 مكتبة contextlib2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `contextlib2`.
